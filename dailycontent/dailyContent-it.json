@@ -1329,9 +1329,9 @@
     {
       "id": 16,
       "notificationTitle": "Oggi: Il Deserto dello Spreco",
-      "notificationText": "What causes the climate impact of food waste? 🗑 - Ricetta del giorno: Pasta Rosa",
+      "notificationText": "Quali sono le cause dell’impatto ambientale dello spreco alimentare? 🗑 - Ricetta del giorno: Pasta Rosa",
       "home": {
-        "title": "What causes the climate impact of food waste?",
+        "title": "Quali sono le cause dell’impatto ambientale dello spreco alimentare?",
         "category": 5
       },
       "pages": [
@@ -1343,32 +1343,32 @@
         {
           "id": 1,
           "type": "text",
-          "title": "But what if we look at the carbon footprint?"
+          "title": "Ma se considerassimo l'impronta carbonica?"
         },
         {
           "id": 2,
           "type": "question",
-          "title": "Half the climate impact of food waste comes from…",
+          "title": "Metà dell'impatto ambientale causato dallo spreco alimentare deriva da…",
           "subtitle": "",
           "answerOptions": [
             {
               "id": 0,
-              "title": "Bread, pasta, and rice 🍞",
+              "title": "Pane, pasta, and riso 🍞",
               "correct": false
             },
             {
               "id": 1,
-              "title": "Meat 🥩",
+              "title": "Carne 🥩",
               "correct": true
             },
             {
               "id": 2,
-              "title": "Dairy 🥛",
+              "title": "Latticini 🥛",
               "correct": false
             }
           ],
           "answerExplanation": {
-            "text": "We don’t waste a lot of meat in terms of weight, but the climate impact of that wasted meat is still much higher than other products.\n\nThis means that there is a bonus benefit of eating less meat: it also helps to reduce the climate problem of food waste.",
+            "text": "Non sprechiamo molta carne in termini di peso, ma l’impatto ambientale di quella carne sprecata è comunque molto più elevato rispetto ad altri prodotti.\n\nCiò significa che mangiare meno carne comporta un ulteriore vantaggio: contribuisce infatti anche a ridurre il problema climatico legato allo spreco alimentare.",
             "imageURL": "https://cdn.shopify.com/s/files/1/0907/3904/8792/files/Carbon_footprint_of_food_waste_1.1_IT.png?v=1793710470",
             "blogURL": "https://www.forkranger.com/the-solution-to-food-waste-starts-with-bread/"
           }
@@ -7577,7 +7577,7 @@
     {
       "id": 86,
       "notificationTitle": "Oggi: La Bella Fattoria",
-      "notificationText": "La carne di mucche allevate al pascolo è più sostenibile? 🥩 - Ricetta del giorno: Italian Test Spinach Pasta Pesto",
+      "notificationText": "La carne di mucche allevate al pascolo è più sostenibile? 🥩 - Ricetta del giorno: Pasta Spinaci e Funghi",
       "home": {
         "title": "La carne di mucche allevate al pascolo è più sostenibile?",
         "category": 15
