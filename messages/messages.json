@@ -494,5 +494,22 @@
     "bodyDE": "Unsere Vision vom guten Leben: weniger Sachen, mehr Erinnerungen. Aber … wenn du doch auf der Suche nach greifbaren Geschenken bist: Unser Saisonkalender ist ein „sicherer“ Weg, mehr Menschen für nachhaltige Ernährung zu begeistern :-) Und mit jedem Kauf unterstützt du unsere Arbeit.",
     "buttonTextDE": "Zum Webshop",
     "buttonURLDE": "https://www.forkranger.com/de/collections/shop"
+  },
+  {
+    "id": 33,
+    "startDate": "17-12-2026",
+    "endDate": "23-12-2026",
+    "titleEN": "Looking for Christmas recipes?",
+    "bodyEN": "We created 10 recipes with some extra flair for a more sustainable Christmas menu! Here’s how to add them to the app: 1️⃣ Go to recipes 2️⃣ Click on the gift icon (top right) 3️⃣ enter the code ‘christmas’. 🎄 And if you have conflicted feelings about a Christmas tree: Frank made a video to discuss the dilemma.",
+    "buttonTextEN": "Watch video",
+    "buttonURLEN": "https://youtube.com/shorts/Cl7WX46lyDo?si=Sdx3pWH3GlYmWitB",
+    "titleNL": "Op zoek naar kerstrecepten?",
+    "bodyNL": "We hebben 10 recepten met wat extra flair samengesteld voor een duurzamer kerstmenu! Zo voeg je ze toe aan de app: 1️⃣ Ga naar recepten 2️⃣ Klik op het cadeautje-icoontje (rechtsboven) 3️⃣ Voer de code ‘christmas’ in. 🎄 En als je gemengde gevoelens hebt over een kerstboom: Frank heeft een video gemaakt (in het Engels) om dit dilemma te bespreken.",
+    "buttonTextNL": "Bekijk de video",
+    "buttonURLNL": "https://youtube.com/shorts/Cl7WX46lyDo?si=Sdx3pWH3GlYmWitB",
+    "titleDE": "Auf der Suche nach Weihnachtsrezepten?",
+    "bodyDE": "Wir haben 10 Rezepte mit dem gewissen Etwas für ein nachhaltigeres Weihnachtsmenü zusammengestellt! So fügst du sie der App hinzu: 1️⃣ Gehe zu Rezepte 2️⃣ Klicke auf das Geschenksymbol (oben rechts) 3️⃣ Gib den Code „christmas“ ein. 🎄 Und falls du gemischte Gefühle gegenüber einem Weihnachtsbaum hast: Frank hat ein Video gedreht (auf Englisch), in dem er dieses Dilemma erörtert.",
+    "buttonTextDE": "Video ansehen",
+    "buttonURLDE": "https://youtube.com/shorts/Cl7WX46lyDo?si=Sdx3pWH3GlYmWitB"
   }
 ]
