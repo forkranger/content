@@ -510,6 +510,14 @@
     "titleDE": "Auf der Suche nach Weihnachtsrezepten?",
     "bodyDE": "Wir haben 10 Rezepte mit dem gewissen Etwas für ein nachhaltigeres Weihnachtsmenü zusammengestellt! So fügst du sie der App hinzu: 1️⃣ Gehe zu Rezepte 2️⃣ Klicke auf das Geschenksymbol (oben rechts) 3️⃣ Gib den Code „christmas“ ein. 🎄 Und falls du gemischte Gefühle gegenüber einem Weihnachtsbaum hast: Frank hat ein Video gedreht (auf Englisch), in dem er dieses Dilemma erörtert.",
     "buttonTextDE": "Video ansehen",
-    "buttonURLDE": "https://youtube.com/shorts/Cl7WX46lyDo?si=Sdx3pWH3GlYmWitB"
+    "buttonURLDE": "https://youtube.com/shorts/Cl7WX46lyDo?si=Sdx3pWH3GlYmWitB",
+    "titleIT": "Test Italian",
+    "bodyIT": "Test italian",
+    "buttonTextIT": "test italian",
+    "buttonURLIT": "https://youtube.com/shorts/Cl7WX46lyDo?si=Sdx3pWH3GlYmWitB",
+    "titleES": "Test Spanish",
+    "bodyES": "Test spanish",
+    "buttonTextES": "test spanish",
+    "buttonURLES": "https://youtube.com/shorts/Cl7WX46lyDo?si=Sdx3pWH3GlYmWitB"
   }
 ]
