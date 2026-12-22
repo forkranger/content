@@ -1383,8 +1383,8 @@
           "id": 4,
           "supporterOnly": true,
           "type": "question",
-          "title": "What percentage of all meat is wasted?",
-          "subtitle": "globally",
+          "title": "In percentuale quanta di tutta la carne prodotta viene sprecata?",
+          "subtitle": "al mondo",
           "answerOptions": [
             {
               "id": 0,
@@ -1403,11 +1403,11 @@
             }
           ],
           "answerExplanation": {
-            "text": "About one fifth of all meat is wasted around the world. Researchers calculated that this equals about 18 billion farm animals.\n\nIn North America this comes down to wasting 7 animal lives per person, per year. In Europe it’s 3.6.",
+            "text": "Circa un quinto della carne prodotta viene sprecato in tutto il mondo. I ricercatori hanno calcolato che questo spreco corrisponde a 18 bilioni di animali da allevamento.\n\nIn Nord America questo si traduce in 7 vite animali sprecate all’anno per ogni persona. In Europa sono 3.6 a persona.",
             "imageURL": "",
             "title": "🙀",
             "sourceURL": "https://www.sciencedirect.com/science/article/pii/S2352550923002579",
-            "urlButtonText": "View source"
+            "urlButtonText": "Visualizza sorgente"
           }
         }
       ]
@@ -1551,7 +1551,7 @@
           "supporterOnly": true,
           "hometitle": "Qual è il più grande ostacolo per le persone che decidono di ridurre il consumo di carne?",
           "type": "text",
-          "title": "Uno studio nei Paesi Bassi ha esaminato come i giovani adulti pensano riguardo al mangiare meno carne."
+          "title": "Uno studio nei Paesi Bassi ha esaminato cosa i giovani adulti pensano riguardo al mangiare meno carne."
         },
         {
           "id": 5,

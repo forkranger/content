@@ -1109,37 +1109,37 @@
           "id": 4,
           "supporterOnly": true,
           "type": "text",
-          "title": "Throwing away food not only costs land and water, but also money 💸"
+          "title": "Buttare via il cibo non solo comporta uno spreco di terra e acqua, ma anche di denaro 💸"
         },
         {
           "id": 5,
           "supporterOnly": true,
           "type": "question",
-          "title": "The cost of food waste in Dutch households is equal to…",
-          "subtitle": "per person per year",
+          "title": "Il costo dello spreco di cibo In italia è pari a…",
+          "subtitle": "a persona all'anno, per una famiglia di 4 persone",
           "answerOptions": [
             {
               "id": 0,
-              "title": "1 Fork Ranger book (29€)",
+              "title": "1 libro di Fork Ranger (29€)",
               "correct": false
             },
             {
               "id": 1,
-              "title": "ca. 2 Fork Ranger books",
+              "title": "Ca.2 libri di Fork Ranger",
               "correct": false
             },
             {
               "id": 2,
-              "title": "ca. 5 Fork Ranger books",
+              "title": "Ca. 4 libri di Fork Ranger",
               "correct": true
             }
           ],
           "answerExplanation": {
-            "text": "The food that people waste at home in the Netherlands is equal to 138€ per person per year. So for a family of four it’s over 500€!\n\nAnd if it would be the case that these 138€ don’t bother you, maybe you can consider buying Fork Ranger books as a gift for your family and friends 😉",
+            "text": "Il valore del cibo che la gente spreca a casa in Italia varia da 375€ a 404€ per famiglia all’anno.\n\nQuindi, se questo non ti disturba, magari puoi prendere in considerazione l'acquisto di libri di Fork Ranger come regalo per la tua famiglia e i tuoi amici 😉",
             "imageURL": "",
             "title": "💸",
-            "sourceURL": "https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Pers overig/Rapport Voedselverspilling 2022.pdf",
-            "urlButtonText": "View source"
+            "sourceURL": "https://www.mdpi.com/2071-1050/16/23/10614",
+            "urlButtonText": "Visualizza sorgente"
           }
         }
       ]
@@ -1383,8 +1383,8 @@
           "id": 4,
           "supporterOnly": true,
           "type": "question",
-          "title": "What percentage of all meat is wasted?",
-          "subtitle": "globally",
+          "title": "In percentuale quanta di tutta la carne prodotta viene sprecata?",
+          "subtitle": "al mondo",
           "answerOptions": [
             {
               "id": 0,
@@ -1403,11 +1403,11 @@
             }
           ],
           "answerExplanation": {
-            "text": "About one fifth of all meat is wasted around the world. Researchers calculated that this equals about 18 billion farm animals.\n\nIn North America this comes down to wasting 7 animal lives per person, per year. In Europe it’s 3.6.",
+            "text": "Circa un quinto della carne prodotta viene sprecato in tutto il mondo. I ricercatori hanno calcolato che questo spreco corrisponde a 18 bilioni di animali da allevamento.\n\nIn Nord America questo si traduce in 7 vite animali sprecate all’anno per ogni persona. In Europa sono 3.6 a persona.",
             "imageURL": "",
             "title": "🙀",
             "sourceURL": "https://www.sciencedirect.com/science/article/pii/S2352550923002579",
-            "urlButtonText": "View source"
+            "urlButtonText": "Visualizza sorgente"
           }
         }
       ]
@@ -1551,7 +1551,7 @@
           "supporterOnly": true,
           "hometitle": "Qual è il più grande ostacolo per le persone che decidono di ridurre il consumo di carne?",
           "type": "text",
-          "title": "Uno studio nei Paesi Bassi ha esaminato come i giovani adulti pensano riguardo al mangiare meno carne."
+          "title": "Uno studio nei Paesi Bassi ha esaminato cosa i giovani adulti pensano riguardo al mangiare meno carne."
         },
         {
           "id": 5,
@@ -1899,7 +1899,7 @@
           "supporterOnly": true,
           "hometitle": "Quante persone sono disposte a mangiare poca carne?",
           "type": "text",
-          "title": "In the Netherlands, 9% of people are eating low amounts of meat 👍"
+          "title": "In Italia l’8% delle persone non mangia carne 👍"
         },
         {
           "id": 5,
@@ -1910,12 +1910,12 @@
           "answerOptions": [
             {
               "id": 0,
-              "title": "15%",
+              "title": "23%",
               "correct": false
             },
             {
               "id": 1,
-              "title": "42%",
+              "title": "59%",
               "correct": true
             },
             {
@@ -1925,11 +1925,11 @@
             }
           ],
           "answerExplanation": {
-            "text": "Naturalmente ci sono ancora molte persone che non vogliono mangiare meno carne. Ma quasi la metà della popolazione è aperta a questa possibilità! Ma non lo stanno ancora facendo. Come disse Gandhi: “La differenza tra ciò che facciamo e ciò che siamo capaci di fare basterebbe a risolvere la maggior parte dei problemi del mondo.”\no Probabilmente c’è qualcuno così anche nel tuo ambiente. Quindi forse imparare a conoscere questa app o ricevere un libro di Fork Ranger è tutto ciò di cui hanno bisogno per agire😉",
+            "text": "Naturalmente ci sono ancora molte persone che non vogliono mangiare meno carne. Ma più della metà della popolazione è aperta a questa possibilità! Ma non lo stanno ancora facendo. Come disse Gandhi: “La differenza tra ciò che facciamo e ciò che siamo capaci di fare basterebbe a risolvere la maggior parte dei problemi del mondo.”\no Probabilmente c’è qualcuno così anche nel tuo ambiente. Quindi forse imparare a conoscere questa app o ricevere un libro di Fork Ranger è tutto ciò di cui hanno bisogno per agire😉",
             "imageURL": "",
             "title": "🫶",
-            "sourceURL": "https://www.pbl.nl/publicaties/hoe-circulair-zijn-nederlandse-consumenten",
-            "urlButtonText": "View source"
+            "sourceURL": "https://smartproteinproject.eu/wp-content/uploads/Smart-Protein-European-Consumer-Survey_2023_extended.pdf",
+            "urlButtonText": "Visualizza sorgente"
           }
         }
       ]
@@ -2182,7 +2182,7 @@
     {
       "id": 26,
       "notificationTitle": "Oggi: Il Deserto dello Spreco",
-      "notificationText": "Scopri un tasto magico per mettere in pausa ⏸️ - Ricetta del giorno: Lasagne Facile al Pesto",
+      "notificationText": "Scopri un tasto magico per mettere in pausa ⏸️ - Ricetta del giorno: Lasagna facile al Pesto",
       "home": {
         "title": "Lo spreco del cibo fresco vs lo spreco del cibo surgelato",
         "category": 5
@@ -2196,7 +2196,7 @@
         {
           "id": 1,
           "type": "question",
-          "title": "Rispetto al cibo fresco, il cibo surgelato avviene…",
+          "title": "Rispetto al cibo fresco, il cibo surgelato viene sprecato...",
           "subtitle": "",
           "answerOptions": [
             {
@@ -2216,7 +2216,7 @@
             }
           ],
           "answerExplanation": {
-            "text": "Il cibo surgelato viene sprecato 6 volte più di quello fresco. Il freezer è come un ‘tasto magico’ per mettere in pausa il decadimento del cibo. E buona notizia: il cibo congelato contiene gli stessi, se non più, nutrienti!\n\nSi può congelare praticamente tutto, persino la lattuga. Certamente, dopo averlo scongelato può cambiare la consistenza, però allora potresti aggiungerlo a una salsa.",
+            "text": "Il cibo surgelato viene sprecato 6 volte meno quello fresco. Il freezer è come un ‘tasto magico’ per mettere in pausa il decadimento del cibo. E buona notizia: il cibo congelato contiene gli stessi, se non più, nutrienti!\n\nSi può congelare praticamente tutto, persino la lattuga. Certamente, dopo averlo scongelato può cambiare la consistenza, però allora potresti aggiungerlo a una salsa.",
             "imageURL": "https://cdn.shopify.com/s/files/1/0907/3904/8792/files/frozen_food_waste_IT.png?v=1793711852",
             "blogURL": "https://www.forkranger.com/the-solution-to-food-waste-starts-with-bread/"
           }
@@ -2438,7 +2438,7 @@
         {
           "id": 1,
           "type": "text",
-          "title": "Quindi, se vuoi mangiarla lo stesso, qual è la quantità sostenibile"
+          "title": "Quindi, se vuoi mangiarla lo stesso, qual è la quantità sostenibile?"
         },
         {
           "id": 2,
@@ -2886,7 +2886,7 @@
             },
             {
               "id": 1,
-              "title": "Più alta dei prodotti a base di carne di maiale⬇️",
+              "title": "Più bassa dei prodotti a base di carne di maiale⬇️",
               "correct": false
             }
           ],
@@ -3841,7 +3841,7 @@
       "notificationTitle": "Oggi: L'Orto",
       "notificationText": "I benefici del cibo di stagione🍁 - Ricetta del giorno: Purè di Patate Dolci con Crauti",
       "home": {
-        "title": "The benefits of seasonal food",
+        "title": "I benefici del cibo di stagione",
         "category": 10
       },
       "pages": [
@@ -4091,9 +4091,9 @@
     {
       "id": 48,
       "notificationTitle": "Oggi: Il Deserto dello Spreco",
-      "notificationText": "Does composting count as food waste? ♻️ - Ricetta del giorno: Riso con Frutta e Arachidi",
+      "notificationText": "Il cibo compostato conta come spreco? ♻️ - Ricetta del giorno: Riso con Frutta e Arachidi",
       "home": {
-        "title": "Does composted food count as food waste?",
+        "title": "Il cibo compostato conta come spreco?",
         "category": 5
       },
       "pages": [
@@ -5326,24 +5326,24 @@
       "notificationTitle": "Oggi: La Grande Fattoria",
       "notificationText": "Ci sono milioni di maiali nei Paesi Bassi. Dove sono?? 🐷 - Ricetta del giorno: Jambalaya di Verdure",
       "home": {
-        "title": "Hidden pigs",
+        "title": "Maiali nascosti",
         "category": 1
       },
       "pages": [
         {
           "id": 0,
           "type": "text",
-          "title": "I Paesi Bassi usano un sistema a stelle per valutare il benessere degli animali. Un prodotto a base di carne può avere da 0 a 3 stelleThe Netherlands uses a star system to show the wellbeing of animals. A meat product can have 0-3 stars ⭐️"
+          "title": "I Paesi Bassi usano un sistema a stelle per valutare il benessere degli animali. Un prodotto a base di carne può avere da 0 a 3 stelle⭐️"
         },
         {
           "id": 1,
           "type": "text",
-          "title": "Soltanto i maiali contrassegnati con 2 o 3 stelle vivono in una stalla da cui possono uscire all’aperto Only the pigs with 2 or 3 stars live in a stable where they can go outside 🐷"
+          "title": "Soltanto i maiali contrassegnati con 2 o 3 stelle vivono in una stalla da cui possono uscire all’aperto 🐷"
         },
         {
           "id": 2,
           "type": "question",
-          "title": "Quale percentuale dei maiali nei Paesi Bassi non escono mai all’apertoHow many of the pigs in the Netherlands never come outside? ",
+          "title": "Quale percentuale dei maiali nei Paesi Bassi non escono mai all’aperto?",
           "subtitle": "",
           "answerOptions": [
             {
@@ -5363,7 +5363,7 @@
             }
           ],
           "answerExplanation": {
-            "text": "Purtroppo è molto difficile trovare carne di maiale a 2-3 stelle. Il benessere degli animali suini è un problema serio.\n\nVediamo spesso mucche nei campi, mentre i maiali sono nascosti alla vista. Non li vedi mai, anche se nell’UE ci sono molti più maiali che muccheUnfortunately it is very difficult to find 2-3 star pork. The animal welfare of pigs is a serious issue.\n\nWe often see cows in the fields, while pigs are hidden out of sight. You never see them, even though there are way more pigs than cows in the Netherlands and the EU.",
+            "text": "Purtroppo è molto difficile trovare carne di maiale a 2-3 stelle. Il benessere degli animali suini è un problema serio.\n\nVediamo spesso mucche nei campi, mentre i maiali sono nascosti alla vista. Non li vedi mai, anche se nell’UE ci sono molti più maiali che mucche.",
             "imageURL": "https://cdn.shopify.com/s/files/1/0907/3904/8792/files/pigs_space_IT.png?v=1793634054"
           }
         },
@@ -5649,7 +5649,7 @@
           ],
           "answerExplanation": {
             "text": "Abbiamo già scoperto che la maggior parte delle persone si preoccupa troppo delle proteine. Ma se segui un'alimentazione completamente vegetale, è utile sapere quali alimenti aggiungono proteine al tuo pasto.\n\nUna manciata di semi di zucca o di girasole è un ottimo modo per aggiungere proteine extra. Danno anche una piacevole croccantezza a qualsiasi pasto, dallo yogurt, al riso e alla pasta.",
-            "imageURL": "https://cdn.shopify.com/s/files/1/0907/3904/8792/files/protein_hacks_2_IT.png?v=1793715603"
+            "imageURL": "https://cdn.shopify.com/s/files/1/0907/3904/8792/files/protein_hacks_2_IT.png?v=1797943266"
           }
         },
         {
@@ -6484,7 +6484,7 @@
           "id": 3,
           "type": "recipe",
           "recipeID": 47,
-          "subtitle": "Sebbene la distanza percorsa dal cibo non sia una misura utile, acquistare prodotti locali è comunque importante per altri motivi. Questa ricetta utilizza molti ingredienti provenienti dai Paesi BassiEven though food miles are not a useful measure, buying local food is still important for other reasons. This recipe uses lots of ingredients from the Netherlands.\n"
+          "subtitle": "Sebbene la distanza percorsa dal cibo non sia una misura utile, acquistare prodotti locali è comunque importante per altri motivi. Questa ricetta utilizza molti ingredienti provenienti dall'Italia."
         },
         {
           "id": 4,
@@ -6827,7 +6827,7 @@
     {
       "id": 78,
       "notificationTitle": "Oggi: La Bella Fattoria",
-      "notificationText": "Come il mangime animale può essere sostenibile 🐷 - Ricetta del giorno: Lasagne Facile al Pesto",
+      "notificationText": "Come il mangime animale può essere sostenibile 🐷 - Ricetta del giorno: Lasagna facile al Pesto",
       "home": {
         "title": "How animal feed can be sustainable",
         "category": 15
@@ -7335,7 +7335,7 @@
             }
           ],
           "answerExplanation": {
-            "text": "Al momento le emissioni risparmiate sono poche perché la maggior parte dell'elettricità viene generata con combustibili fossili. Ma anche quando l'elettricità proviene da fonti rinnovabili, è molto più importante guardare a ciò che mangiamo. La dieta media olandese ha un'impronta di circa 1300 kg di CO2e a persona.Right now the saved emissions are very little because most electricity is generated with fossil fuel. But even when the electricity comes from renewable sources, it’s much more important to look at what we eat. The average Dutch diet has a footprint of around 1300 kg CO2e per person.",
+            "text": "Al momento le emissioni risparmiate sono poche perché la maggior parte dell'elettricità viene generata con combustibili fossili. Ma anche quando l'elettricità proviene da fonti rinnovabili, è molto più importante guardare a ciò che mangiamo. La dieta media olandese ha un'impronta di circa 1300 kg di CO2e a persona.",
             "imageURL": "https://cdn.shopify.com/s/files/1/0907/3904/8792/files/induction_vs_gas_IT.png?v=1793635579"
           }
         },
@@ -8690,7 +8690,7 @@
     {
       "id": 97,
       "notificationTitle": "Oggi: La Compagnia della Forchetta",
-      "notificationText": "Quante persone si preoccupano davvero del clima? 🧐 - Ricetta del giorno: Lasagne con Noci",
+      "notificationText": "Quante persone si preoccupano davvero del clima? 🧐 - Ricetta del giorno: Lasagna con Noci",
       "home": {
         "title": "Quante persone si preoccupano davvero del clima? ?",
         "category": 4
