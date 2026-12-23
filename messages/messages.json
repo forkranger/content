@@ -519,5 +519,30 @@
     "bodyES": "Test spanish",
     "buttonTextES": "test spanish",
     "buttonURLES": "https://youtube.com/shorts/Cl7WX46lyDo?si=Sdx3pWH3GlYmWitB"
+  },
+  {
+    "id": 34,
+    "startDate": "24-12-2026",
+    "endDate": "03-01-2027",
+    "titleEN": "How can we help you in 2027?",
+    "bodyEN": "This year 45,000 new people started their journey here in the app! Together you completed 832,451 stories and marked 25,720 recipes as cooked! 🎉 We have lots of ideas for 2027 but we want to work on what’s most valuable for you. That’s why it would be super helpful if you can fill out this 10-minute survey. Thank you for being part of the Fork Ranger community!",
+    "buttonTextEN": "Fill in survey",
+    "buttonURLEN": "https://tally.so/r/jeyJla",
+    "titleNL": "Hoe kunnen we je helpen in 2027?",
+    "bodyNL": "Dit jaar zijn 45.000 nieuwe mensen hier in de app aan hun reis begonnen! Samen hebben jullie 832.451 verhalen voltooid en 25.720 recepten als gekookt gemarkeerd! 🎉 We hebben veel ideeën voor 2027, maar we willen werken aan wat voor jou het meest waardevol is. Daarom zou het ons enorm helpen als je deze vragenlijst van 10 minuten wilt invullen. Bedankt dat je deel uitmaakt van de Fork Ranger community!",
+    "buttonTextNL": "Vragenlijst invullen",
+    "buttonURLNL": "https://tally.so/r/jeyJla",
+    "titleDE": "Wie können wir dir in 2027 helfen?",
+    "bodyDE": "Dieses Jahr haben 45.000 neue Menschen ihre Reise hier in der App begonnen! Zusammen habt ihr 832.451 Storys abgeschlossen und 25.720 Rezepte als gekocht markiert! 🎉 Wir haben viele Ideen für 2027, aber wir möchten an dem arbeiten, was für dich am wertvollsten ist. Deshalb wäre es eine große Hilfe, wenn du diese 10-minütige Umfrage ausfüllst (die Fragen sind leider nur auf Englisch). Danke, dass du Teil der Fork-Ranger-Community bist!",
+    "buttonTextDE": "Zur Umfrage",
+    "buttonURLDE": "https://tally.so/r/jeyJla",
+    "titleIT": "Test Italian",
+    "bodyIT": "Test italian",
+    "buttonTextIT": "test italian",
+    "buttonURLIT": "https://youtube.com/shorts/Cl7WX46lyDo?si=Sdx3pWH3GlYmWitB",
+    "titleES": "Test Spanish",
+    "bodyES": "Test spanish",
+    "buttonTextES": "test spanish",
+    "buttonURLES": "https://youtube.com/shorts/Cl7WX46lyDo?si=Sdx3pWH3GlYmWitB"
   }
 ]
